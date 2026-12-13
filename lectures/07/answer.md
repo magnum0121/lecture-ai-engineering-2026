@@ -151,6 +151,6 @@ Green の変更：index.py の maxTokens を 16 にする（わざと小さく�
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
-- 片付けの状況：後で行う（予定の時期：2026-12-14）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済（Secrets Manager の `simplechat/gemini-api-key` も削除し、Lambda・CloudWatch Logs・Cognito・API Gateway・CloudFront・secret・state バケットがないことを AWS CLI で確認しました）
+- `terraform destroy` の最後の行：`Destroy complete! Resources: 37 destroyed.`
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：`バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。`
